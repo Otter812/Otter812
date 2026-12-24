@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi everyone, I'm Otter812 🎨
 
-<!--
-**Otter812/Otter812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer. Code. Coffee. Repeat.
 
-Here are some ideas to get you started:
+I'm a frontend developer. Ctrl+C, Ctrl+V enthusiast.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off the clock
+
+- ⚡ My editor config is older than some of my repos.
+
+## Things I build with
+
+- Go & PostgreSQL
+- TypeScript & React
+- Python, Go & Rust
+- Julia
+- Go
+- TypeScript, React & Node.js
+
+## Beyond code
+
+- Enjoys meditation and rock climbing
+- Will happily debate editor themes
+
+## Currently
+
+- 📍 Around Pittsburgh, USA
+- 🔨 Building a static site generator
+
+## A few things about me
+
+- 🌱 Learning Norwegian and Bulgarian
+- 💬 Ask me about databases
+- 📍 Based in Pittsburgh, USA
+
+## Things I'm into
+
+- debugging
+- side projects
+- distributed systems
+
+_Feel free to reach out if something here resonates._
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
